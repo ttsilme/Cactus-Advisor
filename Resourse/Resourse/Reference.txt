@@ -1,0 +1,59 @@
+
+
+Tran, Trien Phat, Fareed Ud Din, Ljiljana Brankovic, Cesar Sanin, and Susan M. Hester. "Advancements in medicinal plant identification using deep learning techniques: a comprehensive review." Vietnam Journal of Computer Science 13, no. 02 (2026): 149-182.
+
+Shukla, Chandra Prakash, Raju Potharaju, Vijaya Nikam, and Mr Hrishikesh Khodade. "Botanical Insights: From Traditional Knowledge to Modern Science."
+
+Bedemariam, Rewina Sahle. "The Rhetoric of Atrocity: Modeling Genocidal Speech." PhD diss., University of Maryland, College Park, 2026.
+
+Cisneros, Aroldo, Loreto Prat, and Carmen Sáenz. "Little-known and under–utilized edible Cacti."
+
+Chauhan, Divya Singh, Disha Mishra, Hamid, Vijay Singh Sharanagat, and Amit K. Jaiswal. "Plant and algal mucilage: a comprehensive review on sources, extraction, functional properties, health benefits, and emerging trends in food." Sustainable Food Technology (2026).
+
+Saeed, Mushtaq. "Comparative Analysis of CNN Architectures and Transfer Learning for Flower Species Classification."
+
+Biswas, Aroni Preya, Mahmuda Tasnim, Özge Süfer, Sagar Chandra Das, Shaswaty Sarker, Min Zhang, and Nahidul Islam. "Honey adulteration detection: a comprehensive review of traditional and modern techniques." Journal of Food Measurement and Characterization 20, no. 4 (2026): 3929-3964.
+
+Ilham, Wanda, and Abubakar Ahmad. "A comprehensive review of convnext architecture in image classification: Performance, applications, and prospects." IJACI: International Journal of Advanced Computing and Informatics 2, no. 2 (2026): 108-114.
+
+Bishikwabo, Gaston Ndeko, Claude Kalunda Muanga, Giresse N. Kasiama, Adrien Byamungu Ndeko, Ange Booka Ilangala, Pierre Luhata Lokadi, Dorothée T. Dinangayi, and Patrick Bondo Memvanga. "Phytochemical profile and pharmacological activities of Opuntia ficus-indica cladodes: bioactive compounds and mechanisms of action—A review." Orapuh Journal 7, no. 5 (2026): e1442-e1442.
+
+Öztaş, Demir Mesut, Hakan Salehi, Özge Demir, Koray Acici, Mehmet Serdar Güzel, Emre Cem Eraslan, Mustafa Sevindik, Ilgaz Akata, and Fatih Ekinci. "Balancing accuracy and efficiency in fine-grained image classification: a systematic comparison of CNN, vision transformer, and hybrid architectures." Plant Systematics and Evolution 312, no. 4 (2026): 30.
+
+Gokten, Adnan, Hasan Beytullah Donmez, Erkut Tekeli, and Faruk Toklu. "A comparative analysis of training from scratch, ImageNet-based transfer learning, and in-domain self-supervised learning for plant disease classification under low-label regimes." (2026): 429-438.
+
+Reza, Md Himel, Md Noman Biswas Sibly, Shaikh Golam Rabbani, Shafayetul Huda Sadi, Md Faysal Ahamed, Fariya Bintay Shafi, Rusab Sarmun, and Muhammad EH Chowdhury. "A comprehensive review of convolutional neural networks: foundations, enhancements and applications." Neural Computing and Applications 38, no. 4 (2026): 56.
+
+Liu, Jianping, Yue Zhang, Jianhua Zhang, Jian Wang, Guomin Zhou, Wei Sun, Libo Liu, Haiyu Ren, Xi Chen, and Pan Liu. "Paft-wpest: wolfberry pests fine-grained classification method based on generative self-supervised learning." Plant Methods 22, no. 1 (2026): 25.
+
+Ahmad, Muhammad Nasar, Xiaohui Yuan, Lichuan Gu, Shuai Yang, Rana Waqar Aslam, Akib Javed, and George D. Bathrellos. "Advancements in deep learning methods for precise weed and rice classification from UAV imagery: a comprehensive review." Discover Agriculture 4, no. 1 (2026): 8.
+
+Woods, Heather. "(Re) Imagining the Techno-Body: Artificial Intelligence, Embodiment, and the Technological Future." (2017).
+
+Nazim, Muhammad, Wajid Raza, Faiz ul Hassan Nasim, Shazia Anjum, Hammad Ullah, Asif Nawaz, Muhammad Ayaz, and Maria Daglia. "Moringa oleifera: a comprehensive review with special emphasis on phytochemistry." Phytochemistry Reviews 25, no. 1 (2026): 891-944.
+
+Al Noman, Abdullah, Nushrat Jahan Mila, Abrar Hameem Bornil, Ayon Mazumder, Nusrat 
+Khan, and Md Hasan Imam Bijoy. "BanglaPlate: Automated Vehicle Number Plate Detection and 
+Recognition using YOLOv8." In 2025 International Conference on Electrical, Computer and 
+Communication Engineering (ECCE), pp. 1-6. IEEE, 2025.
+
+Mila, Nushrat Jahan, Abdullah Al Noman, Abrar Hameem Bornil, Rubaiya Masnun, Md 
+Zarafat Islam, and Md Hasan Imam Bijoy. "BanglaMind: An AI-Powered Chatbot for Emotion 
+and Suicide Risk Detection in Students." In International Conference on Big Data, IoT and 
+Machine Learning, pp. 118-133. Cham: Springer Nature Switzerland, 2025. 
+
+ Al Noman, Abdullah, Nushrat Jahan Mila, Abrar Hameem Bornil, Sadia Afrin, Noshini Islam 
+Naina, and Md Hasan Imam Bijoy. "An Automated Effective Waste Classification and Sorting 
+Using YOLOv8." In 2025 International Conference on Quantum Photonics, Artificial Intelligence, 
+and Networking (QPAIN), pp. 1-6. IEEE, 2025. 
+
+ Al Noman, Abdullah, Nushrat Jahan Mila, Abdullah Al Mamun, Dipta Chandra Banik, Mridul 
+Banik, and Jia Uddin. "AIoT for Road Safety: Unified Vehicle Speed and License Plate 
+Recognition in Bangladesh." In International Conference on Intelligent Data Analysis and 
+Applications (IDAA 2025), pp. 664-678. Atlantis Press, 2026.
+
+Mila, Nushrat Jahan, Abdullah Al Noman, Tanvirul Islam, Dipta Chandra Banik, Abrar 
+Hameem Bornil, and Faria Khan. "AI-Driven Personal Item & Crime Pattern Tracker for 
+Bangladeshi Consumers." In International Conference on Intelligent Data Analysis and 
+Applications (IDAA 2025), pp. 994-1008. Atlantis Press, 2026.
+
